@@ -1,0 +1,28 @@
+<style type="text/css">
+<!--
+body {
+	background-color: #000000;
+	background-image: url();
+}
+-->
+</style>
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+//-->
+</script>
+<p align="center">&nbsp;</p>
+<div align="center">
+  <p>&nbsp;</p>
+  <p><a href="tel:15%20996991504"><img src="LIGAR.jpg" alt="" width="814" height="112" border="0" /></a>
+    </p>
+</div>
+<p align="center"><img src="corpo.jpg" width="814" height="1102" border="0" usemap="#Map">
+  <map name="Map">
+    <area shape="rect" coords="18,10,117,103" href="#" onClick="MM_openBrWindow('AVISO.jpg','','width=560,height=800')">
+  </map>
+</p>
+<p align="center"><a href="https://api.whatsapp.com/send?phone=5515996991504&text=https://api.whatsapp.com/?phone=5515996991504&text=Ol&#225;%20seja%20bem-vindo%20(a)%0AJ&#225;%20vamos%20mandar%20uma%20moto%20buscar%20voc&#234;,%20p/%20facilitar%20compartilhe%20sua%20localiza&#231;&#227;o%20atual%20e%20aguarde%2010%20minutos.%0A&#201;%20o%20tempo%20que%20a%20moto%20levar&#225;%20no%20m&#225;ximo%20p/%20chegar%20at&#233;%20voc&#234;."><img src="carro.jpg" alt="" width="419" height="291" border="0" /> </a>
+  <a href="https://api.whatsapp.com/send?phone=5515996991504&text=https://api.whatsapp.com/?phone=5515996991504&text=Ol&#225;%20seja%20bem-vindo%20(a)%0AJ&#225;%20vamos%20mandar%20uma%20moto%20buscar%20voc&#234;,%20p/%20facilitar%20compartilhe%20sua%20localiza&#231;&#227;o%20atual%20e%20aguarde%2010%20minutos.%0A&#201;%20o%20tempo%20que%20a%20moto%20levar&#225;%20no%20m&#225;ximo%20p/%20chegar%20at&#233;%20voc&#234;.%20"><img src="moto.jpg" width="420" height="291" border="0"></a></p>
